@@ -1,0 +1,115 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 3px;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* centers the logo */
+  position: relative;       /* allows nav links to be absolute */
+  padding: 15px 40px;
+  background-color: #fff;
+  border-bottom: 1px solid #e5e5e5;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* Logo centered */
+.logo img {
+  height: 40px;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Nav links styling */
+.nav-links {
+  display: flex;
+  gap: 25px;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.nav-left {
+  left: 40px;
+}
+
+.nav-right {
+  right: 40px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #444;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 2px;
+  transition: all 0.2s ease-in-out;
+}
+
+.nav-links a:hover {
+    background-color: #feae0d;
+    color: #ffffff;
+    transform: scale(0.8);
+    transition: transform 0.5 ease;
+}
+.home
+.nav-links a.active {
+  color: #444;
+  font-weight: 600;
+}
+
+.nav-links a.live {
+  background-color: #d90000;
+  color: #fff;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 3px;
+}
+
+.nav-links a.live:hover {
+  background-color: #b70000;
+  cursor: pointer;
+}
+
+/* Optional: hide links on smaller screens */
+@media (max-width: 900px) {
+  .nav-left, .nav-right {
+    display: none;
+  }
+}
+.hero p{
+    padding-left: 2px;
+font-size: small;
+}
+/* .ad{
+    margin-left: 450px;
+    margin-top: -350px;
+}
+.imgad{
+  margin-left: 800px;
+  margin-top: -350px;
+  } */
+/* Wrap both in a flex container (recommended) */
+.ads-container {
+  display: flex;
+  align-items: center;   /* aligns them in one straight line vertically */
+  gap: 20px;             /* space between ads */
+  margin-left: 450px;    /* aligns with your existing left image */
+  margin-top: -350px;    /* adjust slightly if needed */
+}
+
+/* Common styling for both ad images */
+.ad img,
+.imgad img {
+  height: 250px;         /* same height */
+  width: auto;
+  object-fit: cover;
+  display: block;
+  border-radius: 6px;    /* optional */
+}
